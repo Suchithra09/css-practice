@@ -1,0 +1,16 @@
+.loader{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    border:20px solid black;
+    border-top:20px solid blue;
+    animation:spinAnimation 1s ease-in 0s infinite normal;
+    background-color:pink;
+}
+@keyframes spinAnimation {
+    from{
+        transform: rotate(0deg);}
+    to{
+        transform: rotate(360deg);}
+
+}

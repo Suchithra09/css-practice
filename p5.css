@@ -1,0 +1,10 @@
+div{
+    height:100px;
+    width:100px;
+    border:2px solid black;
+    background-image:url("download.jpg");
+    background-size:cover;
+    position:fixed;
+    color:white;
+    right:0px;
+}

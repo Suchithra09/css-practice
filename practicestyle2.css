@@ -1,0 +1,45 @@
+/* 
+.traffic-box {
+    height: 300px;
+    width: 120px;
+    background-color: white;
+    border: 3px solid brown;
+    padding:50px;
+}
+.light {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin: auto;
+}
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+} */
+ *{
+    padding:0;
+    margin:0;
+    color:white;
+
+ }
+ #navbar{
+    height:60px;
+    background-color: #0f1111;
+ }
+ button{
+    background-color: #f08804;
+ }
+ #logo{
+    color:#f08804;
+    font-size:25px;
+ }
+ a{
+    margin-right:100px;
+ }

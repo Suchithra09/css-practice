@@ -1,0 +1,59 @@
+/* external style sheet
+h3{
+    color:green;
+}
+p{
+    color:blue;
+}
+button {
+    color:green;
+    background-color:rgb(255,0,0);
+}
+body{
+background-color:#ffffff;
+} */
+ /* universal selector */
+ *{
+    color:blue;
+ }
+ /* elements selector */
+ h3{
+    color:green;
+ }
+ /* id selector */
+ #headingone{
+    color:yellow;
+ }
+ #headingtwo{
+    color:chocolate;
+ }
+ #headingthree{
+    color:brown;
+ }
+ /* class selector */
+ .myclass{
+    color:pink;
+ }
+ #box{
+    background-color:blue;
+ }
+ #one{
+   font-size:30px;
+   line-height:40px;
+   text-transform:capitalize;
+ }
+ #two{
+   font-size:10px;
+ }
+ *
+ h4{
+   text-align:center;
+   text-transform:capitalize;
+   font-family:times new roman;
+ }
+ #outer{
+   font-size:25px;
+ }
+ #inner{
+   font-size:10px;
+ }

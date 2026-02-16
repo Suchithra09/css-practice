@@ -1,0 +1,42 @@
+#box{
+    background-color:blue;
+}
+.heading{
+    color:red;
+}
+button1{
+    background-color:green;
+}
+/* p{
+    text-align:start;
+}
+h1{
+    text-align:end;
+} */
+p{
+    text-align:left;
+    text-decoration:line-through;
+}
+h1{
+    text-align:center;
+    text-decoration:underline;
+}
+
+/* h4{
+font-weight:bolder;
+}
+h5{
+    font-weight:lighter;
+} */
+h4{
+    font-weight:345;
+    }
+    h5{
+        font-weight:600;
+    }
+    h4{
+        font-family:arial;
+        }
+        h5{
+            font-family:monospace;
+        }
